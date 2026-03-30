@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "3808",
+      "email": "simusohil@gmail.com",
+      "password": "Simu@1305",
+      "role": ""
+    }
+  ],
+  "books": [
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "fantasy",
+      "available_copies": 2
+    },
+    {
+      "id": "3",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian",
+      "available_copies": 1
+    },
+    {
+      "id": "4",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Philosophical",
+      "available_copies": 2
+    },
+    {
+      "id": "5",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "available_copies": 1
+    },
+    {
+      "id": "6",
+      "title": "TestBook",
+      "author": "TestAuthor",
+      "genre": "Fantasy",
+      "available_copies": 2
+    }
+  ],
+  "issued_books": [],
+  "borrowed_books": [
+    {
+      "id": "zoatW9nq9JA",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "fantasy"
+    },
+    {
+      "id": "eX5UYAJpojE",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
